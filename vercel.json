@@ -1,0 +1,14 @@
+{
+  "redirects": [
+    {
+      "source": "/yurist-nedvizhimost",
+      "destination": "https://avantekb.ru/yurist-po-nedvizhimosti/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "destination": "https://avantekb.ru/:path*",
+      "permanent": true
+    }
+  ]
+}
